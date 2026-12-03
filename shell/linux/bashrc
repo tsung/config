@@ -75,6 +75,7 @@ export PATH=$HOME/bin:$PATH
 export LANG=zh_TW.UTF-8
 export LC_ALL=zh_TW.UTF-8
 export EDITOR=vim
+export LESS="-R"
 
 # 設 less
 export LC_CTYPE=it_CH.ISO_8859-1
