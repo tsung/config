@@ -1,6 +1,8 @@
-terminator config path: ~/.config/terminator/config
+### Terminator config
 
-GNOME-Commander config backup and recovery
+* terminator config path: ~/.config/terminator/config
+
+### GNOME-Commander config backup and recovery
 
 Backup GNOME Commander config
 
